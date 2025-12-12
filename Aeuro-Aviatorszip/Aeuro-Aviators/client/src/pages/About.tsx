@@ -36,9 +36,20 @@ export default function About() {
         <div className="grid md:grid-cols-2 gap-12 items-center mb-24">
           <div className="bg-white/5 p-8 rounded-2xl border border-white/10">
             <h2 className="text-2xl font-bold text-white mb-4">Our Mission</h2>
-            <p className="text-slate-400 leading-relaxed">
-              To provide transparent, high-quality, and cost-effective aviation training pathways. We simplify the complex process of studying abroad, handling everything from academy selection to visa processing, so you can focus on flying.
-            </p>
+            <div className="text-slate-400 leading-relaxed space-y-4">
+              <p>
+                With countless hours spent above the clouds, one guiding truth has shaped every step of our journey: In aviation, Honesty isn't just a principle; it's a foundation for trust. It's a lifeline. The sky teaches you how clarity, discipline, and integrity together keep a pilot safe. Those same principles are the foundation of our pilot training consulting agency.
+              </p>
+              <p>
+                Over the years, we've watched young aviators grow into confident professionals when they receive the right guidance—not shortcuts, not empty promises, but real mentorship backed by experience. That is the purpose behind this agency: to build a space where every student is supported, empowered with clarity, and guided with sincerity from day one.
+              </p>
+              <p>
+                We believe excellence comes from transparency and consistent effort. Every consultation we offer, every decision we help you make, and every piece of advice we give is grounded in real aviation knowledge. Our goal isn't just to help you clear exams. Our goal is to help you become a capable, disciplined pilot who understands the responsibility of commanding an aircraft.
+              </p>
+              <p>
+                Our mission is simple: to help you rise with the same strength and purpose that carried us through the skies. When you begin your journey with truth and professionalism, the horizon opens wider than you can imagine. And through every stage of your training, we stand with you—<span className="text-primary font-bold">EVERY STEP, EVERY FLIGHT, EVERY TAKEOFF, EVERY LANDING</span>—as you rise toward your dream of becoming a professional pilot.
+              </p>
+            </div>
           </div>
           <div className="flex justify-center">
              <img src={logo} alt="Aeuro Logo" className="h-48 drop-shadow-[0_0_30px_rgba(0,255,255,0.2)]" />

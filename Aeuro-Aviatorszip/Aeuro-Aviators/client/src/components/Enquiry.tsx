@@ -43,7 +43,7 @@ export default function Enquiry() {
       `Message: ${values.message || "N/A"}`
     );
     
-    window.location.href = `mailto:aeuroaviators@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:aeuroaviator@gmail.com?subject=${subject}&body=${body}`;
 
     toast({
       title: "Opening Email Client",
@@ -92,7 +92,7 @@ export default function Enquiry() {
                 </div>
                 <div>
                   <h4 className="text-white font-bold text-lg">Email Us</h4>
-                  <p className="text-slate-400">aeuroaviators@gmail.com</p>
+                  <p className="text-slate-400">aeuroaviator@gmail.com</p>
                 </div>
               </div>
             </div>

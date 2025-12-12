@@ -75,7 +75,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-4 group">
                 <Mail className="w-5 h-5 text-primary shrink-0 group-hover:text-accent transition-colors" />
-                <span>aeuroaviators@gmail.com</span>
+                <span>aeuroaviator@gmail.com</span>
               </li>
             </ul>
           </div>
