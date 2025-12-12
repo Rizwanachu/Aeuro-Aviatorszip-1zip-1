@@ -1,7 +1,32 @@
-import { Instagram, Twitter, Linkedin, Phone, Mail, ArrowUpRight } from "lucide-react";
+import { Instagram, Facebook, Phone, Mail, ArrowUpRight } from "lucide-react";
 import { Separator } from "@/components/ui/separator";
 import { Link } from "wouter";
 import logo from "@assets/Pokecut_1764771943910_1764772013748.png";
+
+const XIcon = ({ size = 18, className = "" }: { size?: number; className?: string }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" className={className}>
+    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+  </svg>
+);
+
+const socialLinks = [
+  { 
+    icon: Instagram, 
+    href: "https://www.instagram.com/aeuroaviators?igsh=ZG9lc3prY2hrbzhm&utm_source=qr",
+    label: "Instagram"
+  },
+  { 
+    icon: Facebook, 
+    href: "https://www.facebook.com/share/17SmeiNp4a/?mibextid=wwXIfr",
+    label: "Facebook"
+  },
+  { 
+    icon: XIcon, 
+    href: "https://x.com/aeuroaviators?s=11",
+    label: "X",
+    isCustom: true
+  },
+];
 
 export default function Footer() {
   return (
@@ -20,9 +45,20 @@ export default function Footer() {
               Transforming aviation dreams into reality. We connect aspiring pilots with Europe's finest academies.
             </p>
             <div className="flex gap-4">
-              {[Instagram, Twitter, Linkedin].map((Icon, i) => (
-                <a key={i} href="#" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-primary hover:text-black hover:border-primary transition-all duration-300 group">
-                  <Icon size={18} className="group-hover:scale-110 transition-transform" />
+              {socialLinks.map((social, i) => (
+                <a 
+                  key={i} 
+                  href={social.href} 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  aria-label={social.label}
+                  className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-primary hover:text-black hover:border-primary transition-all duration-300 group"
+                >
+                  {social.isCustom ? (
+                    <social.icon size={18} className="group-hover:scale-110 transition-transform" />
+                  ) : (
+                    <social.icon size={18} className="group-hover:scale-110 transition-transform" />
+                  )}
                 </a>
               ))}
             </div>
